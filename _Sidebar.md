@@ -3,7 +3,7 @@
 
 ### Documentación general
 - [[Home]]
-- [[Introducción al proyecto]]
+- [[Introducción al proyecto.]]
 - [[Arquitectura del sistema]]
 
 ### Desarrollo
